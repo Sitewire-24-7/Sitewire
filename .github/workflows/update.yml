@@ -1,4 +1,4 @@
-name: Update NewsLens
+name: Update SiteWire
 
 on:
   schedule:
